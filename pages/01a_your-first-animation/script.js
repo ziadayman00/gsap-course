@@ -5,7 +5,7 @@ gsap.to('.card', {
   onComplete: () => {
     gsap.to('.card', {
       y: -20,
-      repeat: -1t,
+      repeat: -1,
       yoyo: true,
       duration: 0.5
     })
